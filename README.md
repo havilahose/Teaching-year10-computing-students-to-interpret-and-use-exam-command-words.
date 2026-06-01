@@ -1,23 +1,21 @@
 # Teaching-year10-computing-students-to-interpret-and-use-exam-command-words.
 A critical evaluation of how I improved the extended response examination performance of a group of Year 10 students in secondary computer science lessons.
-/ (root)  
-├─ README.md         # Overview of project, how to run analyses, cite references  
-├─ references.bib    # Bibliographic entries (BibTeX or text) for all sources  
-├─ data/             # Assessment and survey data  
-│    ├─ raw/         # Original (anonymized) data files (e.g. exam scores)  
-│    ├─ processed/   # Cleaned data sets (e.g. pre/post aggregated scores)  
-│    └─ notes.md     # Data provenance and anonymization log  
-├─ analyses/         # Scripts for any data analysis (e.g. Python or R)  
-│    ├─ analyze.py   # Example analysis script (calculating pre-post differences)  
-│    └─ plots/       # Generated figures (CSV or code for charts)  
-├─ docs/             # Draft write-ups, meeting notes, other documentation  
-│    ├─ draft1.md    # Initial literature review draft  
-│    └─ feedback.md  # Notes on feedback from tutor or peers  
-├─ handouts/         # Copies of relevant classroom materials  
-│    ├─ Unit1.pdf  
-│    ├─ Unit2.pdf  
-│    └─ Unit3.pdf  
-├─ charts/           # Mermaid or other chart source files  
-│    ├─ timeline.mmd # Mermaid Gantt chart  
-│    └─ data_flow.mmd# Mermaid graph of data collection plan  
-└─ README.md  
+
+gantt
+    title 4-Week Intervention Plan (Year 10 Computer Science)
+    dateFormat  YYYY-MM-DD
+    section Week 1: Baseline & Introduction
+    Pre-test quiz on previous topic        :pt, 2026-06-01, 1d
+    Teach command-word definitions        :cw, 2026-06-02, 2d
+    Modeling answers (class examples)     :mo, after cw, 3d
+    Collect initial student confidence survey :sc, 2026-06-04, 1d
+    section Week 2: Guided Practice
+    Practice applying commands to new questions :gp, 2026-06-08, 3d
+    Peer-review of sample answers         :pr, after gp, 2d
+    section Week 3: Independent Practice
+    Individual extended-response task (Unit 3 content):ip, 2026-06-15, 3d
+    Provide targeted feedback             :fb, after ip, 1d
+    section Week 4: Post-Assessment & Reflection
+    Post-test quiz (similar format as pre-test) :qt, 2026-06-22, 1d
+    Collect final confidence survey       :fs, 2026-06-22, 1d
+    Reflect and review student responses  :re, after qt, 2d
