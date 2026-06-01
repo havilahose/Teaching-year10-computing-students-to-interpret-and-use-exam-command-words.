@@ -1,21 +1,10 @@
 # Teaching-year10-computing-students-to-interpret-and-use-exam-command-words.
 A critical evaluation of how I improved the extended response examination performance of a group of Year 10 students in secondary computer science lessons.
 
-gantt
-    title 4-Week Intervention Plan (Year 10 Computer Science)
-    dateFormat  YYYY-MM-DD
-    section Week 1: Baseline & Introduction
-    Pre-test quiz on previous topic        :pt, 2026-06-01, 1d
-    Teach command-word definitions        :cw, 2026-06-02, 2d
-    Modeling answers (class examples)     :mo, after cw, 3d
-    Collect initial student confidence survey :sc, 2026-06-04, 1d
-    section Week 2: Guided Practice
-    Practice applying commands to new questions :gp, 2026-06-08, 3d
-    Peer-review of sample answers         :pr, after gp, 2d
-    section Week 3: Independent Practice
-    Individual extended-response task (Unit 3 content):ip, 2026-06-15, 3d
-    Provide targeted feedback             :fb, after ip, 1d
-    section Week 4: Post-Assessment & Reflection
-    Post-test quiz (similar format as pre-test) :qt, 2026-06-22, 1d
-    Collect final confidence survey       :fs, 2026-06-22, 1d
-    Reflect and review student responses  :re, after qt, 2d
+Theme	Classroom Strategies	Expected Outcomes	Data/Measures
+Assessment Literacy (SAL)<br>(understanding exam demands)	- Explicitly teach command-word definitions (e.g. explain = give reasons).<br>- Provide glossaries (from OCR/AQA) in lessons3.<br>- Model response structure for each command word.<br>- Marking exercises with key-word checklists.	Students correctly interpret question demands; answers match command terms.	- Pre/post quizzes: ability to identify and apply command words correctly.<br>- Improvement in rubric scores for “level of explanation”.<br>- Student self-reports of clarity (surveys).
+Modeling & Scaffolding	- Show exemplar answers that explicitly fulfill the command (e.g. highlight where “explain” yields reasons).<br>- Use “think-aloud” to demonstrate structuring responses.17<br>- Fishbowl peer-demonstrations (students critique model answers).	Students learn answer structure; transfer structure to own writing.	- Compare lengths/detail of student answers before vs after models.<br>- Checklist of inclusion of required answer elements.
+Metacognition/Reflection	- Teach students to self-assess: e.g., compare their answer to a model rubric or examiners’ report comments.6<br>- Encourage peer review: students give feedback on each other’s draft answers.	Students monitor their own understanding; become aware of mistakes.	- Quality of peer-feedback given (coded).<br>- Student ability to revise answers using feedback (pre/post writing samples).
+Feedback (Formative)	- Provide detailed feedback on practice answers, explicitly linking comments to command words (“You answered ‘explain’ with a description; next time give reasons”).<br>- Use exit tickets or quick quizzes on command-word meaning.	Errors in interpretation are corrected; sustained improvement over time.	- Track common errors noted in feedback logs.<br>- Pre/post “confidence in command words” survey.
+Self-Efficacy/Confidence	- Give low-stakes opportunities to succeed (e.g. group quizzes on command words).<br>- Praise correct usage of command words to build confidence.<br>- Set growth-mindset framing: mistakes are learning opportunities.	Increased student confidence and persistence; more complete answers.	- Confidence rating survey (Likert) before/after unit.<br>- Observation: student volunteering or participation increases.
+Transfer of Learning	- Practice command words in varied contexts (e.g. different scenarios: CPU in laptops vs in data centers).<br>- Discuss how to spot command-word cues even when question context changes.	Students can apply concepts to new contexts and recognize same command demand.	- Performance on novel-context questions (compare to familiar-context).<br>- Number of correct answers when question scenario changes vs unchanged.
